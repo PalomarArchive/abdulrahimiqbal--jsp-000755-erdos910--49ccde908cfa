@@ -1,4 +1,6 @@
-import Solution
+module
+
+public import Solution
 
 #check @Erdos910.erdos_910.variants.rudin_CH
 #check @Erdos910.erdos_910_rudin_card_connected
