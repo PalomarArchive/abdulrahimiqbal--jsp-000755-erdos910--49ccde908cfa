@@ -16,8 +16,6 @@ The exact statement of `Erdos910.erdos_910.variants.rudin_CH` matches
 We also include:
 - `Erdos910.erdos_910_rudin_card_connected`: Rudin's set $M$ has at most $\mathfrak{c}$ nontrivial
   connected subsets.
-- `Erdos910.erdos_910_dim1_positive`: The ZFC positive resolution of `erdos_910.parts.i` in
-  dimension $n = 1$.
 
 *References:*
 - [Er44] Erdős, P., *Some remarks on connected sets*. Bull. Amer. Math. Soc. 50 (1944), 442–446.
@@ -49,16 +47,6 @@ theorem erdos_910_rudin_card_connected :
     (ℵ₁ = 𝔠) → ∃ M : Set (EuclideanSpace ℝ (Fin 2)), IsConnected M ∧ M.Nontrivial ∧
       Cardinal.mk {N : Set (EuclideanSpace ℝ (Fin 2)) |
         N ⊆ M ∧ IsConnected N ∧ N.Nontrivial} ≤ 𝔠 := by
-  sorry
-
-/--
-Dimension $n = 1$ positive case of `erdos_910.parts.i` (in ZFC): every nontrivial connected subset
-$X \subseteq \mathbb{R}^1$ contains a nontrivial connected subset $Y \subseteq X$ not homeomorphic
-to $X$.
--/
-theorem erdos_910_dim1_positive :
-    ∀ (X : Set (EuclideanSpace ℝ (Fin 1))), IsConnected X → X.Nontrivial →
-      ∃ Y ⊆ X, IsConnected Y ∧ Y.Nontrivial ∧ ¬ Nonempty (Y ≃ₜ X) := by
   sorry
 
 end Erdos910

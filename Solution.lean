@@ -10,5 +10,4 @@ Imports the complete self-contained proof development in `Erdos910`, providing z
 standard-axiom proofs of all declarations in `Challenge.lean`:
 1. `Erdos910.erdos_910.variants.rudin_CH`
 2. `Erdos910.erdos_910_rudin_card_connected`
-3. `Erdos910.erdos_910_dim1_positive`
 -/

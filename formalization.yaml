@@ -13,8 +13,7 @@ project:
     signature of Erdos910.erdos_910.variants.rudin_CH from google-deepmind/formal-conjectures
     (with CH passed as an explicit implication hypothesis rather than an axiom), together with
     its cardinality corollary Erdos910.erdos_910_rudin_card_connected (M has at most c
-    nontrivial connected subsets) and the ZFC dimension-1 positive result
-    Erdos910.erdos_910_dim1_positive. Internally, the construction operates inside an explicit
+    nontrivial connected subsets). Internally, the construction operates inside an explicit
     piecewise-linear tent Knaster buckethandle continuum BH subset R^2 with an explicit
     4-piece shift homeomorphism Phi : BH equiv_t BH, proving compactness, connectedness,
     indecomposability, dense composants, Rudin's section/strip/block structure, Lemmas 1-4,
@@ -92,11 +91,10 @@ formalization:
   scope: >-
     Completely proves Erdos910.erdos_910.variants.rudin_CH (Rudin's 1958 main theorem under CH
     as an explicit implication hypothesis, matching FormalConjectures/ErdosProblems/910.lean
-    verbatim), Erdos910.erdos_910_rudin_card_connected (cardinality bound <= c on nontrivial
-    connected subsets of M), and Erdos910.erdos_910_dim1_positive (ZFC positive resolution of
-    erdos_910.parts.i for n = 1). Not addressed: erdos_910.parts.i for n >= 2 in ZFC without
-    CH (homeomorphism to all nontrivial connected subsets) and erdos_910.parts.ii for sets of
-    small inductive dimension > 1 (Rudin's continuum BH and subset M have dimension <= 1).
+    verbatim) and Erdos910.erdos_910_rudin_card_connected (cardinality bound <= c on nontrivial
+    connected subsets of M). Not addressed: erdos_910.parts.i (homeomorphism to all nontrivial
+    connected subsets in ZFC without CH) and erdos_910.parts.ii for sets of small inductive
+    dimension > 1 (Rudin's continuum BH and subset M have dimension <= 1).
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -157,13 +155,6 @@ alignment:
       status: "proved"
       note: >-
         Deduces from rudin_CH that M has at most continuum-many nontrivial connected subsets.
-    - source: "Erdős (1944), dimension n = 1 positive case of erdos_910.parts.i"
-      lean: "Erdos910.erdos_910_dim1_positive"
-      module: "Challenge"
-      status: "proved"
-      note: >-
-        Unconditional ZFC proof that every nontrivial connected subset of R^1 contains a
-        non-homeomorphic nontrivial connected subset.
 
 acknowledgements: >-
   Mathlib; google-deepmind/formal-conjectures for the verbatim statement of

@@ -19,12 +19,8 @@ All declarations live in `namespace Erdos910` (exported via `Erdos910` and `Solu
          Cardinal.mk {N : Set (EuclideanSpace ℝ (Fin 2)) |
            N ⊆ M ∧ IsConnected N ∧ N.Nontrivial} ≤ 𝔠
    ```
-3. **`Erdos910.erdos_910_dim1_positive`** (ZFC positive resolution of `erdos_910.parts.i` in dimension $n = 1$):
-   ```lean
-   theorem erdos_910_dim1_positive :
-       ∀ (X : Set (EuclideanSpace ℝ (Fin 1))), IsConnected X → X.Nontrivial →
-         ∃ Y ⊆ X, IsConnected Y ∧ Y.Nontrivial ∧ ¬ Nonempty (Y ≃ₜ X)
-   ```
+
+*(An auxiliary one-dimensional observation `Erdos910.erdos_910_dim1_positive` is also kept in `Erdos910/Main.lean` and omitted from `Challenge.lean` / `comparator.json`.)*
 
 ## Proof Architecture (~9,400 LOC)
 
